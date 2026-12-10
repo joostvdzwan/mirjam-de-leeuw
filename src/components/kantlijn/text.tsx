@@ -2,7 +2,7 @@ import { Fragment, type ReactNode } from "react";
 import { splitTitle } from "@/lib/kantlijn/schema";
 
 /** "PSYCH-K" (with a compound like "-sessie" and trailing punctuation) never breaks at a hyphen. */
-const PSYCH_K = /(PSYCH-K(?:-\p{L}+)?[?.,!:]?)/gu;
+const PSYCH_K = /(PSYCH-K®?(?:-\p{L}+)?[?.,!:]?)/gu;
 
 export function nowrap(text: string): ReactNode {
   const parts = text.split(PSYCH_K);
@@ -10,11 +10,24 @@ export function nowrap(text: string): ReactNode {
   return parts.map((part, i) =>
     i % 2 === 1 ? (
       <span key={i} className="nowrap">
-        {part}
+        {registered(part)}
       </span>
     ) : (
       <Fragment key={i}>{part}</Fragment>
     )
+  );
+}
+
+/** Sets "®" as a small raised mark instead of a full-height glyph. */
+function registered(text: string): ReactNode {
+  const i = text.indexOf("®");
+  if (i === -1) return text;
+  return (
+    <>
+      {text.slice(0, i)}
+      <span className="reg">®</span>
+      {text.slice(i + 1)}
+    </>
   );
 }
 

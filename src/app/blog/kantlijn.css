@@ -201,6 +201,8 @@
 :where(.kantlijn) .meta { margin: 14px 0 0; font-size: var(--text-meta); color: var(--color-muted); }
 
 /* Signature: the reader's question as a text message, Mirjam's short reply, then the title */
+/* DM Sans already draws "®" small and raised; only the Lora one needs .reg */
+:where(.kantlijn) :is(.msg, .toc-side, .toc, .margin-note, .know-well, .sources, .breadcrumb) .reg { font-size: inherit; line-height: inherit; vertical-align: baseline; margin-left: 0; }
 :where(.kantlijn) .thread { display: flex; flex-direction: column; gap: 6px; }
 :where(.kantlijn) .thread__stamp { margin: 0 0 6px; align-self: center; font-size: 12px; line-height: 1.4; color: var(--color-muted); }
 :where(.kantlijn) .thread__day { font-weight: 600; }

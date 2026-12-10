@@ -244,6 +244,14 @@ body {
   letter-spacing: 0;
 }
 
+/* "®" after PSYCH-K, set small and raised (see nowrap() in kantlijn/text.tsx) */
+.reg {
+  font-size: 0.55em;
+  line-height: 0;
+  vertical-align: 0.8em;
+  margin-left: 0.04em;
+}
+
 /* Kantlijn message bubbles on the site: same tail as the blog (see kantlijn.css) */
 @utility msg-tail-in {
   &::after {

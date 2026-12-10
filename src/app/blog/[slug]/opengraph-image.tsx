@@ -74,14 +74,14 @@ export default async function ArticleOpenGraphImage({ params }: { params: Promis
               lineHeight: 1.25,
             }}
           >
-            {(article?.readerQuestion ?? "Notities van Mirjam de Leeuw").split(" ").map((word, i) => (
+            {(article?.readerQuestion ?? "Notities van Mirjam van der Zwan - de Leeuw").split(" ").map((word, i) => (
               <span key={i}>{word}</span>
             ))}
           </div>
         </div>
 
         <div style={{ display: "flex", justifyContent: "space-between", fontFamily: "DM Sans", fontSize: 24, color: colors.inkSoft }}>
-          <span>Mirjam de Leeuw</span>
+          <span>Mirjam van der Zwan - de Leeuw</span>
           <span>Coachingpraktijk De Leeuw · Leiden</span>
         </div>
       </div>

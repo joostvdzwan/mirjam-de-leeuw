@@ -91,7 +91,7 @@ function AuthorCard() {
       <Image
         className="author-card__img"
         src="/kantlijn/mirjam-portret.jpg"
-        alt="Portret van Mirjam de Leeuw"
+        alt="Portret van Mirjam van der Zwan - de Leeuw"
         width={112}
         height={146}
         sizes="112px"
@@ -136,7 +136,7 @@ export default function FrontPage({ track }: { track?: Track }) {
         <CtaBand
           line="Iets gelezen dat bleef hangen?"
           accent="Dan praten we er graag verder over."
-          text="In een gratis kennismaking van 30 minuten vertel je wat er speelt, en kijken we samen of mijn manier van werken bij je past."
+          text="In een gratis telefonische kennismaking van 20 à 30 minuten vertel je wat er speelt, en kijken we samen of mijn manier van werken bij je past."
         />
       </main>
     </>

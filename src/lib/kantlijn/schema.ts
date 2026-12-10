@@ -32,7 +32,7 @@ export const articleSchema = z
     readerQuestion: z.string().max(90).endsWith("?"),
     shortAnswer: z
       .string()
-      .refine((s) => wordCount(s) >= 25 && wordCount(s) <= 70, "Short answer: aim for 40–60 words"),
+      .refine((s) => wordCount(s) >= 15 && wordCount(s) <= 70, "Short answer: 15–70 words"),
     standfirst: z.string().max(160),
     published: isoDate,
     updated: isoDate,
@@ -50,7 +50,7 @@ export const articleSchema = z
     faq: z.array(z.object({ q: z.string().endsWith("?"), a: z.string().min(2) })).min(2),
     sources: z.array(z.string()).default([]),
     cta: z.object({ line: z.string(), accent: z.string() }),
-    related: z.array(z.string()).length(3),
+    related: z.array(z.string()).min(1).max(3),
     pillar: z.string().optional(),
     draft: z.boolean().default(false),
   })

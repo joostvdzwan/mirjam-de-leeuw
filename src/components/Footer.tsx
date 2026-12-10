@@ -71,7 +71,7 @@ export default function Footer() {
                 target="_blank"
                 className="body-xs body-xs-regular text-brown-muted hover:text-sage-dark transition-colors"
               >
-                Kantlijn op Instagram
+                Instagram
               </a>
             )}
           </div>

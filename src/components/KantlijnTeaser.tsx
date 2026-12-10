@@ -58,7 +58,7 @@ export default function KantlijnTeaser() {
             Notities van <em className="font-[family-name:var(--font-heading)]">Mirjam</em>
           </h2>
           <p className="body-lg body-lg-regular max-w-md text-brown-muted">
-            Korte stukken over PSYCH-K, over werken met mensen en over wat ik meenam uit de GGZ.
+            Korte stukken over PSYCH-K®, over werken met mensen en over wat ik meenam uit de ggz.
             Elke notitie begint bij een vraag die ik vaak krijg.
           </p>
 

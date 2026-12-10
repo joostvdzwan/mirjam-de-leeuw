@@ -46,12 +46,12 @@ export default async function ArticlePage({ params }: Props) {
             <KnowWell limits={article.limits} />
             <Faq title={article.faqTitle} items={article.faq} />
             <AuthorBlock updated={article.updated} />
-            <Sources sources={article.sources} />
+            <Sources sources={article.sources} body={article.body} />
           </div>
           <CtaBand
             line={article.cta.line}
             accent={article.cta.accent}
-            text="In 30 minuten vertel je wat er speelt, en kijken we samen of mijn manier van werken bij je past. Gratis en vrijblijvend."
+            text="In een telefonisch gesprek van 20 à 30 minuten vertel je wat er speelt, en kijken we samen of mijn manier van werken bij je past. Gratis en vrijblijvend."
           />
           <RelatedNotes items={getRelated(article.related)} />
         </article>

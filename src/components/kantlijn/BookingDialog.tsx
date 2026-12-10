@@ -46,7 +46,7 @@ function Signature() {
   return (
     <div className="signature">
       <Image className="avatar" src="/kantlijn/mirjam-gezicht.jpg" alt="" width={26} height={26} sizes="26px" />
-      Mirjam de Leeuw
+      Mirjam van der Zwan - de Leeuw
     </div>
   );
 }
@@ -201,7 +201,7 @@ export default function BookingDialog({
                     <span>Je kiest een moment dat jou past.</span>
                   </li>
                   <li>
-                    <span>We praten 30 minuten, gratis en vrijblijvend.</span>
+                    <span>We bellen 20 à 30 minuten, gratis en vrijblijvend.</span>
                   </li>
                 </ol>
               </div>
@@ -229,7 +229,7 @@ export default function BookingDialog({
               <p className="booking__intro">
                 {isQuestion
                   ? "Welke vraag zou jij hier willen lezen? Ik lees ze allemaal zelf, en over de vragen die vaak terugkomen schrijf ik een notitie."
-                  : `Laat je naam en e-mailadres achter. Ik mail je binnen ${replyTime} een paar momenten voor een gratis gesprek van 30 minuten.`}
+                  : `Laat je naam en e-mailadres achter. Ik mail je binnen ${replyTime} een paar momenten voor een gratis telefonisch gesprek van 20 à 30 minuten.`}
               </p>
               <Signature />
             </div>

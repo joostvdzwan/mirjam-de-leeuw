@@ -6,7 +6,7 @@ alwaysApply: false
 
 # Kantlijn — rules
 
-You are building **Kantlijn**, the blog of Coachingpraktijk De Leeuw (Mirjam de Leeuw,
+You are building **Kantlijn**, the blog of Coachingpraktijk De Leeuw (Mirjam van der Zwan - de Leeuw,
 coach in Leiden). The design source is `design/`. Read `design/components.md` before
 writing any component and match `design/screenshots/` pixel-for-pixel where possible.
 The static pages in `design/reference/` are the ground truth for markup, spacing and

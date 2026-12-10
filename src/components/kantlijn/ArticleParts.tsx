@@ -221,7 +221,8 @@ function SourceText({ text }: { text: string }) {
   );
 }
 
-export function Sources({ sources }: { sources: string[] }) {
+/** Sources cited with <Voetnoot n> get a link back to the text; APA-style citations in the prose don't. */
+export function Sources({ sources, body }: { sources: string[]; body: string }) {
   if (!sources.length) return null;
   return (
     <section className="sources" id="bronnen" aria-labelledby="h-bronnen">
@@ -229,10 +230,15 @@ export function Sources({ sources }: { sources: string[] }) {
       <ol>
         {sources.map((source, i) => (
           <li key={i} id={`bron-${i + 1}`}>
-            <SourceText text={source} />{" "}
-            <a href={`#ref-${i + 1}`} aria-label="Terug naar de tekst">
-              ↩
-            </a>
+            <SourceText text={source} />
+            {body.includes(`<Voetnoot n={${i + 1}}`) && (
+              <>
+                {" "}
+                <a href={`#ref-${i + 1}`} aria-label="Terug naar de tekst">
+                  ↩
+                </a>
+              </>
+            )}
           </li>
         ))}
       </ol>

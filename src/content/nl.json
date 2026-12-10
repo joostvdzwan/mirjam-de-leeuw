@@ -272,7 +272,7 @@
   "pages": {
     "psych-k-coaching-leiden": {
       "label": "PSYCH-K® coaching",
-      "kantlijn": "wat-is-psych-k",
+      "kantlijn": "mijn-ervaring-met-psych-k",
       "summary": "Werk aan overtuigingen die je tegenhouden, op een diepere laag.",
       "metaTitle": "PSYCH-K® coaching in Leiden — Coachingpraktijk De Leeuw",
       "metaDescription": "PSYCH-K® coaching in Leiden bij psycholoog (MSc) Mirjam van der Zwan - de Leeuw. Werk aan overtuigingen die je tegenhouden. Kosteloos kennismakingsgesprek.",
@@ -331,6 +331,7 @@
     },
     "wandelcoaching-leiden": {
       "label": "Wandelcoaching",
+      "kantlijn": "buiten-word-ik-gelukkiger",
       "summary": "Coaching in beweging, buiten in en rondom Leiden.",
       "metaTitle": "Wandelcoaching in Leiden — Coachingpraktijk De Leeuw",
       "metaDescription": "Wandelcoaching in en rondom Leiden bij psycholoog (MSc) Mirjam van der Zwan - de Leeuw. Buiten, in beweging, in gesprek. Kosteloos kennismakingsgesprek.",
@@ -536,7 +537,7 @@
     },
     "over-mirjam": {
       "label": "Over Mirjam",
-      "kantlijn": "waarom-ik-een-eigen-praktijk-begon",
+      "kantlijn": "waarom-ik-mijn-vak-op-mijn-manier-doe",
       "summary": "Psycholoog (MSc) en coach met ervaring in de jeugd-GGZ.",
       "metaTitle": "Over Mirjam van der Zwan - de Leeuw, psycholoog (MSc) en coach",
       "metaDescription": "Mirjam van der Zwan - de Leeuw is psycholoog (MSc Kinder- en Jeugdpsychologie, Universiteit Leiden), SKJ-geregistreerd en coach in Leiden. Lees over haar achtergrond en werkwijze.",

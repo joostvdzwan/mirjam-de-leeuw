@@ -8,22 +8,22 @@ export const KANTLIJN = {
   name: "Kantlijn",
   basePath: "/blog",
   intro:
-    "Notities van Mirjam de Leeuw over PSYCH-K, over werken met mensen en over wat ik meenam uit de GGZ.",
-  stripIntro: "Notities van Mirjam de Leeuw over PSYCH-K, werken met mensen en de GGZ",
+    "Notities van Mirjam van der Zwan - de Leeuw over PSYCH-K®, over werken met mensen en over wat ik meenam uit de ggz.",
+  stripIntro: "Notities van Mirjam over PSYCH-K®, werken met mensen en de ggz",
   crisisLine:
     "Acute nood? Bel 112 of je huisarts(enpost). Denk je aan zelfdoding? Bel 113 of gratis 0800-0113.",
   bookingSafety:
     "Niet voor acute hulp. Bij nood: 112 of je huisarts(enpost). Bij gedachten aan zelfdoding: 113 of 0800-0113.",
   replyTime: "[termijn]",
-  instagramUrl: null as string | null,
+  instagramUrl: "https://www.instagram.com/coachingpraktijkdeleeuw/" as string | null,
   author: {
-    name: "Mirjam de Leeuw",
+    name: "Mirjam van der Zwan - de Leeuw",
     aboutPath: "/over-mirjam",
-    cardBio: "Coach in Leiden. Werkte 6,5 jaar in de jeugd-GGZ. SKJ-registratie 130005177.",
-    role: "Coach in Leiden",
+    cardBio: "Psycholoog (MSc) en coach in Leiden. Werkte 6,5 jaar in de jeugd-ggz. SKJ-registratie 130005177.",
+    role: "Psycholoog (MSc) en coach in Leiden",
     registration: "SKJ-registratie 130005177",
     registerUrl: "https://skjeugd.nl",
-    ggz: "Werkte 6,5 jaar in de jeugd-GGZ en daarna als gedragswetenschapper in een Jeugdteam.",
+    ggz: "Werkte 6,5 jaar in de jeugd-ggz en daarna 1,5 jaar als gedragswetenschapper in een jeugdteam.",
   },
   /** Fallback for the booking links when JavaScript is off. */
   contactFallback: "/#contact",

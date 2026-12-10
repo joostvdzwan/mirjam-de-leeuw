@@ -2,7 +2,7 @@ import type { Element, ElementContent, Root as HastRoot, RootContent } from "has
 import type { Root as MdastRoot, PhrasingContent, Text } from "mdast";
 import { SKIP, visit } from "unist-util-visit";
 
-const PSYCH_K = /(PSYCH-K(?:-\p{L}+)?[?.,!:]?)/u;
+const PSYCH_K = /(PSYCH-K®?(?:-\p{L}+)?[?.,!:]?)/u;
 
 /**
  * Wraps every "PSYCH-K" in <span class="nowrap"> so it never breaks at the hyphen.
@@ -21,7 +21,7 @@ export function remarkNowrap() {
           ? ({
               type: "emphasis",
               data: { kantlijnNowrap: true, hName: "span", hProperties: { className: ["nowrap"] } },
-              children: [{ type: "text", value }],
+              children: registered(value),
             } as PhrasingContent)
           : ({ type: "text", value } as Text)
       );
@@ -29,6 +29,21 @@ export function remarkNowrap() {
       return [SKIP, index + replacement.length];
     });
   };
+}
+
+/** Sets "®" as a small raised mark instead of a full-height glyph. */
+function registered(value: string): PhrasingContent[] {
+  const i = value.indexOf("®");
+  if (i === -1) return [{ type: "text", value }];
+  return [
+    { type: "text", value: value.slice(0, i) },
+    {
+      type: "emphasis",
+      data: { kantlijnNowrap: true, hName: "span", hProperties: { className: ["reg"] } },
+      children: [{ type: "text", value: "®" }],
+    } as PhrasingContent,
+    ...(i + 1 < value.length ? [{ type: "text", value: value.slice(i + 1) } as Text] : []),
+  ];
 }
 
 const hasClass = (el: Element, name: string) =>
